@@ -19,11 +19,11 @@ import org.springframework.web.client.RestTemplate
 import org.verapdf.gf.foundry.VeraGreenfieldFoundryProvider
 import java.util.function.Supplier
 
+// Bruker annen profil for å skille Application fra Application i no.nav.helse.flex etter oppgradering til
+// Spring Boot 3.2.0. Husk å angi at ActiveProfile er "localtesting" i Run Configuration.
 @SpringBootApplication(
     exclude = [DataSourceAutoConfiguration::class],
 )
-// Bruker annen profil for å skille Application fra Application i no.nav.helse.flex etter oppgradering til
-// Spring Boot 3.2.0. Husk å angi at ActiveProfile er "localtesting" i Run Configuration.
 @Profile("localtesting")
 class Application
 
